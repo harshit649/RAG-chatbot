@@ -1,0 +1,41 @@
+FlowAPI — Company Knowledge Base
+=================================
+
+ABOUT THE COMPANY
+FlowAPI is a Bangalore-based SaaS platform founded in 2022 that helps 
+small businesses integrate APIs without writing code. The company has 
+45 employees and serves over 3,000 customers across India and Southeast Asia.
+
+LEADERSHIP
+The CEO is Arjun Mehta, who previously led engineering at Razorpay. 
+The CTO is Priya Krishnan, ex-Stripe. The Head of Product is Karthik Iyer.
+
+PRICING
+FlowAPI has three pricing tiers:
+- Starter: ₹999/month — up to 10,000 API calls, 1 user
+- Growth: ₹4,999/month — up to 100,000 API calls, 5 users, priority support
+- Enterprise: Custom pricing — unlimited calls, SSO, dedicated CSM
+
+All plans include a 14-day free trial. No credit card required.
+
+PASSWORD RESET
+To reset your password: go to flowapi.com/login, click "Forgot password", 
+enter your registered email, and follow the link sent to your inbox. 
+The reset link is valid for 30 minutes. If you don't receive the email, 
+check your spam folder or contact support@flowapi.com.
+
+REFUND POLICY
+FlowAPI offers a 30-day money-back guarantee on all annual plans.
+Monthly plans are non-refundable but can be cancelled anytime to stop 
+future billing. Refunds are processed within 7 business days to the 
+original payment method.
+
+SUPPORT
+Email: support@flowapi.com (response within 4 hours, 9am-9pm IST)
+Priority support for Growth and Enterprise customers includes Slack channel access.
+
+DATA & SECURITY
+FlowAPI is SOC 2 Type II certified. All data is encrypted at rest 
+using AES-256 and in transit using TLS 1.3. Data is stored in 
+AWS Mumbai region. Customers can request data export or deletion 
+at any time per GDPR and DPDP Act compliance.
